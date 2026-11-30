@@ -1058,6 +1058,10 @@
     body.gallery .card.has-cover .cover-area{height:auto;}
     body.gallery .card-overlay{position:static;opacity:1;background:none;padding:18px 18px 20px;border-top:1px solid #2a2a2a;}
     body.gallery .card-overlay .sub{text-transform:uppercase;letter-spacing:.3px;font-size:13px;color:#8a8a8a;}
+    /* edit / remove buttons: only visible while hovering the card */
+    body.gallery .card .card-actions{opacity:0;pointer-events:none;transition:opacity .15s ease;}
+    body.gallery .card:hover .card-actions, body.gallery .card:focus-within .card-actions{opacity:1;pointer-events:auto;}
+    @media (hover:none){ body.gallery .card .card-actions{opacity:1;pointer-events:auto;} }
   }
 
   body.gallery{background-color:#000;}
