@@ -3771,7 +3771,7 @@ function render(){
       const previewBtn = (activeCat==='music' && e.preview && !selectMode)
         ? `<button class="prev-btn card-prev" data-prev="${e.id}" onclick="event.stopPropagation();togglePreview('${e.id}')" title="${escapeHtml('Play preview' + (e.previewLabel ? ': ' + e.previewLabel : ''))}">▶</button>` : '';
       const titleBlock = `<h4>${escapeHtml(e.title)}</h4>${sub ? `<p class="sub">${escapeHtml(sub)}</p>` : ''}`;
-      const metaBlock = `<div class="card-meta">${catnoTag}${chips.join('')}</div><div class="stars-view">${stars}</div>`;
+      const metaBlock = `<div class="card-meta">${catnoTag}${chips.join('')}</div>`;   // star rating is hidden on the card; it still shows in the detail window
       const isReorderable = sortBy==='custom' && !selectMode;
       const moveBtns = isReorderable ? `
             <button class="icon-btn move-btn" onclick="event.stopPropagation();moveCard('${e.id}','up')" title="Move up">↑</button>
