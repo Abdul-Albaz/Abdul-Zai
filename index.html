@@ -1216,7 +1216,11 @@
     body.gallery.side-hidden .panel > .toolbar{display:none;}
   }
   @media (min-width:769px){
-    body.gallery .grid-cards{padding-left:calc(var(--pad-l,0) * 1px);padding-right:calc(var(--pad-r,0) * 1px);}
+    /* Cards margins: one pair for the view WITH the filters sidebar, one pair for the view WITHOUT it.
+       They only pad the cards area, so the sidebar always keeps its own fixed size. */
+    body.gallery .grid-cards{box-sizing:border-box;min-width:0;padding-left:calc(var(--pad-l-side,0) * 1px);padding-right:calc(var(--pad-r-side,0) * 1px);}
+    body.gallery.side-hidden .grid-cards{padding-left:calc(var(--pad-l,0) * 1px);padding-right:calc(var(--pad-r,0) * 1px);}
+    body.gallery:not(.side-hidden) .panel > .toolbar{flex:none;width:max-content;}
   }
   /* ---- Customize = live side panel (page stays visible and usable) ---- */
   #lookOverlay{background:transparent;pointer-events:none;align-items:stretch;justify-content:flex-end;padding:12px;}
@@ -1594,7 +1598,12 @@
 
         <div class="look-section">
           <div class="field full">
-            <label>Item cards margins (Gallery look, computer screens)</label>
+            <label>Cards margins when the filters sidebar is SHOWN (Gallery look, computer screens)</label>
+            <label style="margin-top:6px;display:block;">Space on the left of the cards: <span id="lookPadLeftSideVal">0</span></label>
+            <input type="range" id="lookPadLeftSide" min="0" max="600" value="0" style="width:100%;" oninput="onLookSpace('padLeftSide', this.value)">
+            <label style="margin-top:8px;display:block;">Space on the right of the cards: <span id="lookPadRightSideVal">0</span></label>
+            <input type="range" id="lookPadRightSide" min="0" max="600" value="0" style="width:100%;" oninput="onLookSpace('padRightSide', this.value)">
+            <label style="margin-top:16px;display:block;">Cards margins when the filters sidebar is HIDDEN</label>
             <label style="margin-top:6px;display:block;">Space on the left of the cards: <span id="lookPadLeftVal">0</span></label>
             <input type="range" id="lookPadLeft" min="0" max="600" value="0" style="width:100%;" oninput="onLookSpace('padLeft', this.value)">
             <label style="margin-top:8px;display:block;">Space on the right of the cards: <span id="lookPadRightVal">0</span></label>
@@ -4874,10 +4883,17 @@ const SPACES = {
   spaceBelow: ['--space-below', 0, 100, 18, 'lookSpaceBelow'],
   tabGap:     ['--tab-gap',     0,  50, 10, 'lookTabGap'],
   padLeft:    ['--pad-l',       0, 600,  0, 'lookPadLeft'],
-  padRight:   ['--pad-r',       0, 600,  0, 'lookPadRight']
+  padRight:   ['--pad-r',       0, 600,  0, 'lookPadRight'],
+  padLeftSide:  ['--pad-l-side',  0, 600,  0, 'lookPadLeftSide'],
+  padRightSide: ['--pad-r-side',  0, 600,  0, 'lookPadRightSide']
 };
 function applySpaces(){
   const root = document.documentElement;
+  // carry over: margins you saved before the split now belong to both views until you change them separately
+  if(siteTheme){
+    if(siteTheme.padLeftSide==null && siteTheme.padLeft!=null) siteTheme.padLeftSide = siteTheme.padLeft;
+    if(siteTheme.padRightSide==null && siteTheme.padRight!=null) siteTheme.padRightSide = siteTheme.padRight;
+  }
   const t = siteTheme || {};
   Object.keys(SPACES).forEach(k=>{
     const [cssVar, min, max] = SPACES[k];
