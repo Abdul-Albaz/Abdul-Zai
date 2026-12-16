@@ -13473,6 +13473,27 @@
   ],
   "boardgames": [
     {
+      "title": "Stardew valley boardgame",
+      "owner": "Zai",
+      "designer": "",
+      "publisher": "",
+      "genre": "",
+      "players": "",
+      "playTime": "",
+      "age": "",
+      "edition": "",
+      "condition": "New",
+      "sealed": "Not sealed",
+      "quantity": "",
+      "price": "0",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/1797404215264-stardew-valley-boardgame.jpg",
+      "id": "mxps2y8kxhvou",
+      "addedAt": 1797404248532
+    },
+    {
       "title": "Metal Gear Solid: The Board Game",
       "owner": "Abdul",
       "designer": "",
@@ -13644,5 +13665,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797403960702
+  "savedAt": 1797404249234
 }
