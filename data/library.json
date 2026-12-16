@@ -13634,13 +13634,15 @@
       "figures": "#f2f2f2",
       "boardgames": "#f2f2f2"
     },
-    "padLeft": 9,
-    "padRight": 0
+    "padLeft": 0,
+    "padRight": 0,
+    "padLeftSide": 9,
+    "padRightSide": 0
   },
   "iconImage": "",
   "iconImages": {
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797399817458
+  "savedAt": 1797401604435
 }
