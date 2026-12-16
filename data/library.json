@@ -5379,6 +5379,23 @@
   ],
   "music": [
     {
+      "title": "Lord of the Rings theme",
+      "owner": "",
+      "artist": "",
+      "format": "Vinyl",
+      "genre": "",
+      "quantity": "",
+      "price": "",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/1797398872417-cover.jpg",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ad/3b/9f/ad3b9f64-bf76-07fa-5ff8-22a8fc337982/mzaf_16106440049905039902.plus.aac.p.m4a",
+      "previewLabel": "Lord of the Rings Theme — Flute Witch",
+      "id": "mxpowrfkahc6v",
+      "addedAt": 1797398920928
+    },
+    {
       "title": "Uzumaki",
       "owner": "",
       "artist": "",
@@ -13571,5 +13588,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797398837966
+  "savedAt": 1797398921630
 }
