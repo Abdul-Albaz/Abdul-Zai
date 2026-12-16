@@ -1154,6 +1154,9 @@
   body.gallery .gh-status.err{color:#ff8a7a;}
   body.gallery .gh-status.ok{color:#8fd6a8;}
   body.gallery .detail-notes{background:rgba(255,255,255,.06);}
+  /* Play preview button: --ink is white inside gallery modals, so give it its own readable colors */
+  body.gallery .detail-modal .btn.btn-ghost.prev-act{background:#1f1f1f;color:#fff;border:1px solid #333;}
+  body.gallery .detail-modal .btn.btn-ghost.prev-act:hover, body.gallery .detail-modal .btn.btn-ghost.prev-act.playing, body.gallery .detail-modal .btn.btn-ghost.prev-act.playing:hover{background:var(--tape);border-color:var(--tape);color:var(--on-tape,#fff);}
   body.gallery .detail-row select.quick, body.gallery .detail-row input.quick{background:#000;border:1px solid #333;color:#fff;border-radius:3px;}
   body.gallery .progress-bar{background:rgba(255,255,255,.14);}
   body.gallery .progress-fill, body.gallery .detail-stars{color:#fff;}
