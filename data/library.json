@@ -5434,7 +5434,7 @@
   "music": [
     {
       "title": "Lord of the Rings",
-      "owner": "",
+      "owner": "Zai",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -5761,7 +5761,7 @@
       "title": "hollow knight gods and nightmares",
       "rating": 0,
       "cover": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/1791791176104-hollow-knight-gods-and-nightmares.jpg",
-      "owner": "",
+      "owner": "Zai",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -5846,7 +5846,7 @@
       "title": "imagine dragons smoke + mirrors ten",
       "rating": 0,
       "cover": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/1791791272191-smoke-mirrors-ten.jpg",
-      "owner": "",
+      "owner": "Zai",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -5880,7 +5880,7 @@
       "title": "michael jackson bad",
       "rating": 0,
       "cover": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/1791791317085-bad.jpg",
-      "owner": "",
+      "owner": "Zai",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -13644,5 +13644,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797403794027
+  "savedAt": 1797403811914
 }
