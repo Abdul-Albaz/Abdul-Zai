@@ -13613,7 +13613,7 @@
     "spaceBelow": 9,
     "spaceAbove": 56,
     "tabGap": 27,
-    "titleBelow": 27,
+    "titleBelow": 22,
     "priceColors": {
       "games": "#ffb22e",
       "music": "#ffb433",
@@ -13644,5 +13644,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797401793758
+  "savedAt": 1797401797013
 }
