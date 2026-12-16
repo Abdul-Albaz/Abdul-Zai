@@ -5379,6 +5379,23 @@
   ],
   "music": [
     {
+      "title": "Uzumaki",
+      "owner": "",
+      "artist": "",
+      "format": "Vinyl",
+      "genre": "",
+      "quantity": "",
+      "price": "",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/1797398830462-cover.jpg",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/aa/61/15aa617d-9e86-ea59-b4e0-1705aa12e4bb/mzaf_9603261860970540582.plus.aac.p.m4a",
+      "previewLabel": "Uzumaki — Colin Stetson",
+      "id": "mxpouyvj06de3",
+      "addedAt": 1797398837263
+    },
+    {
       "title": "Star Wars",
       "owner": "",
       "artist": "",
@@ -13554,5 +13571,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797398760448
+  "savedAt": 1797398837966
 }
