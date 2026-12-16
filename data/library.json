@@ -1,6 +1,24 @@
 {
   "games": [
     {
+      "title": "Mafia Old Country",
+      "owner": "Abdul",
+      "platform": "PS5",
+      "publisher": "",
+      "genre": "",
+      "sealed": "Not sealed",
+      "rarity": "",
+      "status": "Backlog",
+      "quantity": "",
+      "price": "",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/1797399590663-cover.jpg",
+      "id": "mxppbir87bsul",
+      "addedAt": 1797399609524
+    },
+    {
       "title": "Carrion",
       "owner": "Zai",
       "platform": "nintendo switch",
@@ -13588,5 +13606,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797399534878
+  "savedAt": 1797399610227
 }
