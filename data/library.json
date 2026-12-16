@@ -5659,7 +5659,7 @@
       "title": "clair obscur: expedition 33",
       "rating": 0,
       "cover": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/1784126642350-clair-obscur-expedition-33.jpg",
-      "owner": "",
+      "owner": "Zai",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -5829,7 +5829,7 @@
       "title": "dancing queen",
       "rating": 0,
       "cover": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/1791798473321-dancing-queen.jpg",
-      "owner": "",
+      "owner": "Zai",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -5965,7 +5965,7 @@
       "title": "best of beatles",
       "rating": 0,
       "cover": "https://i.ebayimg.com/images/g/WowAAOSwK6JhsN2q/s-l1200.jpg",
-      "owner": "",
+      "owner": "Zai",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -5982,7 +5982,7 @@
       "title": "best of bee geez",
       "rating": 0,
       "cover": "https://upload.wikimedia.org/wikipedia/en/9/9b/Bee_Gees-Their_Greatest_Hits-The_Record.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-      "owner": "",
+      "owner": "Zai",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -13644,5 +13644,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797403768858
+  "savedAt": 1797403794027
 }
