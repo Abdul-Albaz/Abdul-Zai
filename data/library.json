@@ -13607,13 +13607,13 @@
     "titleFont": "barlow",
     "titleSize": 53,
     "picSize": 107,
-    "titleGap": 30,
+    "titleGap": 31,
     "detailsColor": "#ffffff",
     "guestImage": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/site-guest-1792392645592.gif",
     "spaceBelow": 9,
     "spaceAbove": 56,
     "tabGap": 27,
-    "titleBelow": 19,
+    "titleBelow": 27,
     "priceColors": {
       "games": "#ffb22e",
       "music": "#ffb433",
@@ -13644,5 +13644,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797401779472
+  "savedAt": 1797401793758
 }
