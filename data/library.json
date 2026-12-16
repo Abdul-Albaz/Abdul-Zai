@@ -1,6 +1,24 @@
 {
   "games": [
     {
+      "title": "Final fantasy resonance",
+      "owner": "Abdul",
+      "platform": "Nintendo Switch 2",
+      "publisher": "",
+      "genre": "",
+      "sealed": "Not sealed",
+      "rarity": "",
+      "status": "Backlog",
+      "quantity": "",
+      "price": "50",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/1797398474623-final-fantasy-resonance.jpg",
+      "id": "mxponhwq5dufj",
+      "addedAt": 1797398488682
+    },
+    {
       "title": "Have a nice death",
       "owner": "Abdul",
       "platform": "nintendo switch",
@@ -13501,5 +13519,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797398382303
+  "savedAt": 1797398489385
 }
