@@ -5451,7 +5451,7 @@
     },
     {
       "title": "Uzumaki",
-      "owner": "",
+      "owner": "Zai",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -5587,7 +5587,7 @@
     },
     {
       "title": "The Witches of Eastwick",
-      "owner": "",
+      "owner": "Zai",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -5638,7 +5638,7 @@
     },
     {
       "title": "Twin Peaks",
-      "owner": "",
+      "owner": "Zai",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -5710,7 +5710,7 @@
       "title": "Twin Peaks Fire Walk with Me",
       "rating": 0,
       "cover": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/1791790687838-twin-peaks-fire-walk-with-me.jpg",
-      "owner": "",
+      "owner": "Zai",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -13644,5 +13644,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797403945022
+  "savedAt": 1797403960702
 }
