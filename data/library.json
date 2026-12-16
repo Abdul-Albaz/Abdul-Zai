@@ -1,6 +1,24 @@
 {
   "games": [
     {
+      "title": "Infamous",
+      "owner": "Abdul",
+      "platform": "playstation 4",
+      "publisher": "",
+      "genre": "",
+      "sealed": "Not sealed",
+      "rarity": "",
+      "status": "Backlog",
+      "quantity": "",
+      "price": "10",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://media.gamestop.com/i/gamestop/10109954/inFAMOUS-Second-Son",
+      "id": "mxppe1yjfyu6l",
+      "addedAt": 1797399727723
+    },
+    {
       "title": "Batman Arkham Night",
       "owner": "Abdul",
       "platform": "playstation 4",
@@ -13624,5 +13642,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797399683210
+  "savedAt": 1797399728425
 }
