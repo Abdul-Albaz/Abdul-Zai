@@ -13635,7 +13635,7 @@
       "boardgames": "#f2f2f2"
     },
     "padLeft": 155,
-    "padRight": 0,
+    "padRight": 121,
     "padLeftSide": 9,
     "padRightSide": 0
   },
@@ -13644,5 +13644,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797401638355
+  "savedAt": 1797401645844
 }
