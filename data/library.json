@@ -5434,7 +5434,7 @@
   "music": [
     {
       "title": "Lord of the Rings",
-      "owner": "Zai",
+      "owner": "Abdul",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -5570,7 +5570,7 @@
     },
     {
       "title": "Mother Music Revisited",
-      "owner": "",
+      "owner": "Abdul",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -5604,7 +5604,7 @@
     },
     {
       "title": "Persona 4",
-      "owner": "",
+      "owner": "Zai",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -5812,7 +5812,7 @@
       "title": "my friend jack",
       "rating": 0,
       "cover": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/1791798415879-my-friend-jack.jpg",
-      "owner": "",
+      "owner": "Zai",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -5863,7 +5863,7 @@
       "title": "michael jackson thriller",
       "rating": 0,
       "cover": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/1791791296615-thriller.jpg",
-      "owner": "",
+      "owner": "Zai",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -5931,7 +5931,7 @@
       "title": "queen jazz",
       "rating": 0,
       "cover": "https://musicstation.be/cdn/shop/products/0602547202741-3000px-001_460x@2x.jpg?v=1697027424",
-      "owner": "",
+      "owner": "Zai",
       "artist": "",
       "format": "Vinyl",
       "genre": "",
@@ -13644,5 +13644,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797403811914
+  "savedAt": 1797403868643
 }
