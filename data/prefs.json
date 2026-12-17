@@ -12,7 +12,7 @@
         "status": "All"
       },
       "music": {
-        "sortBy": "title",
+        "sortBy": "added",
         "sortChosen": true,
         "owner": "all",
         "platform": "All",
@@ -54,7 +54,7 @@
         "status": "All"
       }
     },
-    "updatedAt": 1797403998546
+    "updatedAt": 1797481592713
   },
   "zai": {
     "sortBy": "title",
