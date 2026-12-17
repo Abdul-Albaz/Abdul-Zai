@@ -1788,6 +1788,7 @@ const FIELDS = {
     {key:'title', label:'Title', type:'text', full:true, required:true},
     {key:'owner', label:'Owner', type:'text', list:['Abdul','Zai','Both'], placeholder:'Abdul, Zai, Both, or a name'},
     {key:'platform', label:'Platform', type:'text', placeholder:'e.g. PS4, PS5 (more than one is fine)'},
+    {key:'region', label:'Version', type:'select', options:['Japan','Europe','USA','UK','Australia','Asia','Korea','Hong Kong','Taiwan','Brazil','Middle East','Region free','Other'], allowBlank:true},
     {key:'publisher', label:'Publisher', type:'text', placeholder:'e.g. Yacht Club Games'},
     {key:'genre', label:'Genre', type:'text', placeholder:'e.g. RPG, Platformer'},
     {key:'sealed', label:'Sealed?', type:'select', options:['Not sealed','Sealed']},
@@ -2183,7 +2184,7 @@ const CSV_ALIASES = {
   manufacturer:['manufacturer','maker','brand'],
   model:['model'],
   edition:['edition','color','colour'],
-  region:['region'],
+  region:['region','version','game version'],
   condition:['condition'],
   boxed:['box','boxed'],
   serial:['serial','serialnumber','serial number'],
@@ -2206,7 +2207,7 @@ const CSV_ALIASES = {
 };
 
 const CSV_HINTS = {
-  games: 'CSV columns: title, owner, platform, publisher, sealed?, rarity, finished, quantity, price, purchaseDate, rating, notes',
+  games: 'CSV columns: title, owner, platform, version (Japan/Europe/USA/UK/Australia/Asia/Korea/...), publisher, sealed?, rarity, finished, quantity, price, purchaseDate, rating, notes',
   music: 'CSV columns: title, owner, artist, format, genre, quantity, price, purchaseDate, rating, notes',
   books: 'CSV columns: title, owner, author, format, genre, status, dimensions, quantity, price, purchaseDate, rating, notes',
   consoles: 'CSV columns: title (or name), owner, manufacturer, model, edition, region, condition, box, serial, quantity, price, purchaseDate, rating, notes',
@@ -2235,6 +2236,21 @@ function normalizeSelectValue(fieldDef, raw){
   }
   const match = fieldDef.options.find(o => o.toLowerCase() === raw.trim().toLowerCase());
   if(match) return match;
+  if(fieldDef.key==='region' && activeCat==='games'){
+    const k = raw.trim().toLowerCase();
+    if(['jp','jpn','japanese','ntsc-j','ntsc-jp'].includes(k)) return 'Japan';
+    if(['eu','eur','pal','european'].includes(k)) return 'Europe';
+    if(['uk','gb','british','united kingdom'].includes(k)) return 'UK';
+    if(['au','aus','oceania','pal-a'].includes(k)) return 'Australia';
+    if(['kr','kor','korean','south korea'].includes(k)) return 'Korea';
+    if(['hk','hkg'].includes(k)) return 'Hong Kong';
+    if(['tw','twn'].includes(k)) return 'Taiwan';
+    if(['br','bra','brazilian'].includes(k)) return 'Brazil';
+    if(['me','mea','arabic','gulf'].includes(k)) return 'Middle East';
+    if(['free','all','region-free','regionfree','multi','worldwide'].includes(k)) return 'Region free';
+    if(['asian','english asia','asia english'].includes(k)) return 'Asia';
+    if(['us','usa','ntsc','ntsc-u','ntsc-us','america','north america','american','united states'].includes(k)) return 'USA';
+  }
   const yn = toYesNo(raw);
   if(yn !== null){
     if(fieldDef.key === 'sealed') return yn ? 'Sealed' : 'Not sealed';
@@ -2625,7 +2641,7 @@ function openSlip(entry){
     const val = entry ? (entry[f.key] ?? '') : '';
     let inner = `<label>${f.label}</label>`;
     if(f.type==='select'){
-      inner += `<select data-key="${f.key}">${f.options.map(o=>`<option ${o===val?'selected':''}>${o}</option>`).join('')}</select>`;
+      inner += `<select data-key="${f.key}">${f.allowBlank?`<option value="" ${!val?'selected':''}>—</option>`:''}${f.options.map(o=>`<option ${o===val?'selected':''}>${o}</option>`).join('')}</select>`;
     } else if(f.type==='textarea'){
       inner += `<textarea data-key="${f.key}" placeholder="${f.placeholder||''}">${val}</textarea>`;
     } else if(f.list){
@@ -3378,11 +3394,13 @@ function openDetail(id){
 
   const skipKeys = new Set(['title', subKey, 'notes', 'price', 'purchaseDate', 'pagesRead', 'pagesTotal']);
   const rows = FIELDS[cat]
-    .filter(f=>!skipKeys.has(f.key) && (entry[f.key] || (canEdit && (f.key==='owner' || f.key==='status'))))
+    .filter(f=>!skipKeys.has(f.key) && (entry[f.key] || (canEdit && (f.key==='owner' || f.key==='status' || (cat==='games' && f.key==='region')))))
     .map(f=>{
       let v = `<span class="v">${escapeHtml(String(entry[f.key]||''))}</span>`;
       if(canEdit && f.key==='status'){
         v = `<select class="quick" onchange="quickSet('${entry.id}','status',this.value)">${f.options.map(o=>`<option ${o===entry.status?'selected':''}>${o}</option>`).join('')}</select>`;
+      } else if(canEdit && cat==='games' && f.key==='region'){
+        v = `<select class="quick" onchange="quickSet('${entry.id}','region',this.value)"><option value="">—</option>${f.options.map(o=>`<option ${o===entry.region?'selected':''}>${o}</option>`).join('')}</select>`;
       } else if(canEdit && f.key==='owner'){
         const opts = ['Abdul','Zai','Both'];
         if(entry.owner && !opts.includes(entry.owner)) opts.push(entry.owner);
@@ -3763,6 +3781,7 @@ function render(){
       if(qtyOf(e) > 1) chips.push(`<span class="chip chip-qty" title="${qtyOf(e)} copies">×${qtyOf(e)}</span>`);
       if((activeCat==='games' || activeCat==='books') && e.status) chips.push(`<span class="chip status-${statusClass(e.status)}">${escapeHtml(e.status)}</span>`);
       if((activeCat==='music' || activeCat==='books') && e.format) chips.push(`<span class="chip">${e.format}</span>`);
+      if(activeCat==='games' && e.region) chips.push(`<span class="chip chip-region">${escapeHtml(e.region)}</span>`);
       if(activeCat==='games' && e.sealed==='Sealed') chips.push(`<span class="chip chip-sealed">Sealed</span>`);
       if(activeCat==='games' && e.publisher) chips.push(`<span class="chip">${e.publisher}</span>`);
       if(activeCat==='games' && e.rarity) chips.push(`<span class="chip">${e.rarity}</span>`);
