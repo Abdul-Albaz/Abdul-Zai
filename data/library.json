@@ -1,6 +1,24 @@
 {
   "games": [
     {
+      "title": "Rayman retold",
+      "owner": "Abdul",
+      "platform": "Nintendo Switch 2",
+      "publisher": "",
+      "genre": "",
+      "sealed": "Not sealed",
+      "rarity": "",
+      "status": "Backlog",
+      "quantity": "",
+      "price": "40",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://m.media-amazon.com/images/I/81GO5wRzH4L.jpg",
+      "id": "mxr1ahmv7g4ed",
+      "addedAt": 1797480182983
+    },
+    {
       "title": "Infamous",
       "owner": "Abdul",
       "platform": "playstation 4",
@@ -13665,5 +13683,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797404249234
+  "savedAt": 1797480183687
 }
