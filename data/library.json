@@ -5452,6 +5452,23 @@
   ],
   "music": [
     {
+      "title": "Red Dead Redemption 2",
+      "owner": "",
+      "artist": "",
+      "format": "Vinyl",
+      "genre": "",
+      "quantity": "",
+      "price": "",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://arclineusa.com/cdn/shop/files/the-music-of-red-dead-redemption-2-original-soundtrack-vinyl-lakeshore-records-1169568.jpg?v=1780003396&width=1445",
+      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fb/4f/4c/fb4f4c68-e8bb-b680-b0f3-9a05d1a6be88/mzaf_13432019348526288015.plus.aac.p.m4a",
+      "previewLabel": "Red Dead Redemption 2 — Geek Music",
+      "id": "mxr240bgvpitj",
+      "addedAt": 1797481560220
+    },
+    {
       "title": "Lord of the Rings",
       "owner": "Abdul",
       "artist": "",
@@ -13684,5 +13701,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797481163610
+  "savedAt": 1797481560922
 }
