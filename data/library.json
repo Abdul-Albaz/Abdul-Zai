@@ -5458,7 +5458,7 @@
       "format": "Vinyl",
       "genre": "",
       "quantity": "",
-      "price": "",
+      "price": "70",
       "purchaseDate": "",
       "notes": "",
       "rating": 0,
@@ -5475,7 +5475,7 @@
       "format": "Vinyl",
       "genre": "",
       "quantity": "",
-      "price": "",
+      "price": "30",
       "purchaseDate": "",
       "notes": "",
       "rating": 0,
@@ -5492,7 +5492,7 @@
       "format": "Vinyl",
       "genre": "",
       "quantity": "",
-      "price": "",
+      "price": "40",
       "purchaseDate": "",
       "notes": "",
       "rating": 0,
@@ -5509,7 +5509,7 @@
       "format": "Vinyl",
       "genre": "",
       "quantity": "",
-      "price": "",
+      "price": "30",
       "purchaseDate": "",
       "notes": "",
       "rating": 0,
@@ -13701,5 +13701,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797481759935
+  "savedAt": 1797481863839
 }
