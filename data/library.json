@@ -13679,7 +13679,7 @@
   "theme": {
     "color": "#171512",
     "image": "",
-    "dim": 66,
+    "dim": 76,
     "titleFont": "barlow",
     "titleSize": 52,
     "picSize": 101,
@@ -13720,5 +13720,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797845862706
+  "savedAt": 1797845873229
 }
