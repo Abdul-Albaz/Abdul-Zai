@@ -13678,7 +13678,7 @@
   "icon": "🏠",
   "theme": {
     "color": "#171512",
-    "image": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-background-1797845878867.jpg",
+    "image": "",
     "dim": 76,
     "titleFont": "barlow",
     "titleSize": 52,
@@ -13720,5 +13720,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797845881795
+  "savedAt": 1797845885206
 }
