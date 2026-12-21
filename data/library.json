@@ -13677,7 +13677,7 @@
   ],
   "icon": "🏠",
   "theme": {
-    "color": "#2a1620",
+    "color": "#171512",
     "image": "",
     "dim": 66,
     "titleFont": "barlow",
@@ -13720,5 +13720,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797845858741
+  "savedAt": 1797845862706
 }
