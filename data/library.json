@@ -1,6 +1,25 @@
 {
   "games": [
     {
+      "title": "Twisted Metal",
+      "owner": "Abdul",
+      "platform": "Playstation 3",
+      "region": "Europe",
+      "publisher": "",
+      "genre": "",
+      "sealed": "Not sealed",
+      "rarity": "",
+      "status": "Backlog",
+      "quantity": "",
+      "price": "20",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://cdn.mobygames.com/covers/18242566-twisted-metal-playstation-3-front-cover.png",
+      "id": "mxwvpfde01kji",
+      "addedAt": 1797833599250
+    },
+    {
       "title": "Rayman retold",
       "owner": "Abdul",
       "platform": "Nintendo Switch 2",
@@ -13701,5 +13720,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1797481863839
+  "savedAt": 1797833599954
 }
