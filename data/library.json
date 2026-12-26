@@ -6051,6 +6051,25 @@
   ],
   "books": [
     {
+      "title": "DCC #6: The Eye of the Bedlam Bride",
+      "owner": "Zai",
+      "author": "Matt Dinniman",
+      "format": "Hardcover",
+      "genre": "",
+      "status": "Currently Reading",
+      "pagesRead": "",
+      "pagesTotal": "",
+      "dimensions": "",
+      "quantity": "",
+      "price": "",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1734098749i/220772912.jpg",
+      "id": "my4pzl6sy79fr",
+      "addedAt": 1798307725060
+    },
+    {
       "title": "DCC #4: The Gate of the Feral Gods",
       "owner": "Zai",
       "author": "Matt Dinniman",
@@ -13758,5 +13777,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1798307682252
+  "savedAt": 1798307725761
 }
