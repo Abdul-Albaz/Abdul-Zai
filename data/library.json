@@ -6051,6 +6051,25 @@
   ],
   "books": [
     {
+      "title": "The Secret History",
+      "owner": "Zai",
+      "author": "Donna Tartt",
+      "format": "Paperback",
+      "genre": "",
+      "status": "TBR",
+      "pagesRead": "",
+      "pagesTotal": "",
+      "dimensions": "",
+      "quantity": "",
+      "price": "9",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1430768634i/70897.jpg",
+      "id": "my4q5it1adve5",
+      "addedAt": 1798308001909
+    },
+    {
       "title": "My Name Is Red",
       "owner": "Zai",
       "author": "Orhan Pamuk",
@@ -13815,5 +13834,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1798307946508
+  "savedAt": 1798308002610
 }
