@@ -6051,6 +6051,25 @@
   ],
   "books": [
     {
+      "title": "DCC #8: A Parade of Horribles",
+      "owner": "Zai",
+      "author": "Matt Dinniman",
+      "format": "Hardcover",
+      "genre": "",
+      "status": "TBR",
+      "pagesRead": "",
+      "pagesTotal": "",
+      "dimensions": "",
+      "quantity": "",
+      "price": "",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1768406680i/228928465.jpg",
+      "id": "my4q0ujy7mmrt",
+      "addedAt": 1798307783854
+    },
+    {
       "title": "DCC #6: The Eye of the Bedlam Bride",
       "owner": "Zai",
       "author": "Matt Dinniman",
@@ -13777,5 +13796,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1798307725761
+  "savedAt": 1798307784555
 }
