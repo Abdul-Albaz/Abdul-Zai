@@ -69,7 +69,7 @@
         "status": "All"
       },
       "books": {
-        "sortBy": "added",
+        "sortBy": "title",
         "sortChosen": true,
         "owner": "all",
         "platform": "All",
@@ -111,6 +111,6 @@
         "status": "All"
       }
     },
-    "updatedAt": 1798307882642
+    "updatedAt": 1798308548787
   }
 }
