@@ -68,16 +68,16 @@
         "platform": "All",
         "status": "All"
       },
-      "music": {
+      "books": {
         "sortBy": "added",
-        "sortChosen": false,
+        "sortChosen": true,
         "owner": "all",
         "platform": "All",
         "status": "All"
       },
-      "books": {
-        "sortBy": "title",
-        "sortChosen": true,
+      "music": {
+        "sortBy": "added",
+        "sortChosen": false,
         "owner": "all",
         "platform": "All",
         "status": "All"
@@ -111,6 +111,6 @@
         "status": "All"
       }
     },
-    "updatedAt": 1794230088882
+    "updatedAt": 1798307882642
   }
 }
