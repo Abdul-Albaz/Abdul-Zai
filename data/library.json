@@ -6051,25 +6051,6 @@
   ],
   "books": [
     {
-      "title": "DCC: Dungeon Crawler Carl, Vol. 1",
-      "owner": "Zai",
-      "author": "Matt Dinniman",
-      "format": "Paperback",
-      "genre": "",
-      "status": "Completed",
-      "pagesRead": "",
-      "pagesTotal": "",
-      "dimensions": "",
-      "quantity": "",
-      "price": "",
-      "purchaseDate": "",
-      "notes": "",
-      "rating": 0,
-      "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1760892951i/242977916.jpg",
-      "id": "my4q29q89wg3p",
-      "addedAt": 1798307850176
-    },
-    {
       "title": "DCC #8: A Parade of Horribles",
       "owner": "Zai",
       "author": "Matt Dinniman",
@@ -13815,5 +13796,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1798307850877
+  "savedAt": 1798307870981
 }
