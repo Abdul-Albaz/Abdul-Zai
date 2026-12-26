@@ -6051,6 +6051,25 @@
   ],
   "books": [
     {
+      "title": "My Name Is Red",
+      "owner": "Zai",
+      "author": "Orhan Pamuk",
+      "format": "Paperback",
+      "genre": "",
+      "status": "TBR",
+      "pagesRead": "",
+      "pagesTotal": "",
+      "dimensions": "",
+      "quantity": "",
+      "price": "",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1699076565i/75015247.jpg",
+      "id": "my4q4biny1zn4",
+      "addedAt": 1798307945807
+    },
+    {
       "title": "DCC #8: A Parade of Horribles",
       "owner": "Zai",
       "author": "Matt Dinniman",
@@ -13796,5 +13815,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1798307870981
+  "savedAt": 1798307946508
 }
