@@ -73,7 +73,7 @@
         "sortChosen": true,
         "owner": "all",
         "platform": "All",
-        "status": "All"
+        "status": "TBR"
       },
       "music": {
         "sortBy": "added",
@@ -111,6 +111,6 @@
         "status": "All"
       }
     },
-    "updatedAt": 1798308773420
+    "updatedAt": 1798308868267
   }
 }
