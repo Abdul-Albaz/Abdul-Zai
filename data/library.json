@@ -13184,6 +13184,26 @@
   ],
   "artbooks": [
     {
+      "title": "My Neighbor Totoro: The Official Cookbook",
+      "owner": "",
+      "series": "Studio Ghibli",
+      "author": "",
+      "publisher": "",
+      "format": "Hardcover",
+      "language": "",
+      "dimensions": "",
+      "condition": "New",
+      "sealed": "Not sealed",
+      "quantity": "",
+      "price": "",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://m.media-amazon.com/images/I/818FjbPtMpL._SL1500_.jpg",
+      "id": "my4qcnznsqxpt",
+      "addedAt": 1798308335219
+    },
+    {
       "title": "Fallout 4",
       "owner": "Abdul",
       "series": "",
@@ -13910,5 +13930,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1798308220192
+  "savedAt": 1798308335920
 }
