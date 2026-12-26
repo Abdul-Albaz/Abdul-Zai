@@ -6051,6 +6051,25 @@
   ],
   "books": [
     {
+      "title": "The Shadow of the Wind",
+      "owner": "Zai",
+      "author": "Carlos Ruiz Zafón",
+      "format": "Paperback",
+      "genre": "",
+      "status": "TBR",
+      "pagesRead": "",
+      "pagesTotal": "",
+      "dimensions": "",
+      "quantity": "",
+      "price": "",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1534674218i/41221441.jpg",
+      "id": "my4qa6oy72wcj",
+      "addedAt": 1798308219490
+    },
+    {
       "title": "The Master and Margarita",
       "owner": "Zai",
       "author": "Mikhail Bulgakov",
@@ -13891,5 +13910,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1798308146021
+  "savedAt": 1798308220192
 }
