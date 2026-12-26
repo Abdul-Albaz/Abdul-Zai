@@ -6051,6 +6051,25 @@
   ],
   "books": [
     {
+      "title": "The Calamity Club",
+      "owner": "Zai",
+      "author": "Kathryn Stockett",
+      "format": "Hardcover",
+      "genre": "",
+      "status": "TBR",
+      "pagesRead": "",
+      "pagesTotal": "",
+      "dimensions": "",
+      "quantity": "",
+      "price": "",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1772826292i/249378811.jpg",
+      "id": "my4q763qy58mr",
+      "addedAt": 1798308078758
+    },
+    {
       "title": "The Director",
       "owner": "Zai",
       "author": "Daniel Kehlmann",
@@ -13853,5 +13872,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1798308050494
+  "savedAt": 1798308079460
 }
