@@ -69,11 +69,11 @@
         "status": "All"
       },
       "books": {
-        "sortBy": "added",
+        "sortBy": "author",
         "sortChosen": true,
         "owner": "all",
         "platform": "All",
-        "status": "TBR"
+        "status": "All"
       },
       "music": {
         "sortBy": "added",
@@ -111,6 +111,6 @@
         "status": "All"
       }
     },
-    "updatedAt": 1798308868267
+    "updatedAt": 1798308982376
   }
 }
