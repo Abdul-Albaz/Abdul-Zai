@@ -11312,12 +11312,12 @@
       "title": "Furthermore",
       "rating": 0,
       "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1454343290i/28110143.jpg",
-      "status": "Currently Reading",
+      "status": "DNF",
       "owner": "",
       "author": "Tahereh Mafi",
       "format": "Paperback",
       "genre": "",
-      "pagesRead": "1",
+      "pagesRead": "",
       "pagesTotal": "",
       "dimensions": "",
       "quantity": "",
@@ -13949,5 +13949,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1798308761484
+  "savedAt": 1798308764671
 }
