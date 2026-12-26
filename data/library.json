@@ -9825,7 +9825,7 @@
       "title": "Coraline: Graphic Novel",
       "rating": 0,
       "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1528063479i/40317448.jpg",
-      "status": "Completed",
+      "status": "DNF",
       "owner": "",
       "author": "Neil Gaiman",
       "format": "Paperback",
@@ -13949,5 +13949,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1798308767993
+  "savedAt": 1798308796104
 }
