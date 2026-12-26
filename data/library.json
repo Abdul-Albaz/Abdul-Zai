@@ -6051,6 +6051,25 @@
   ],
   "books": [
     {
+      "title": "Madonna in a Fur Coat",
+      "owner": "Zai",
+      "author": "Sabahattin Ali",
+      "format": "Paperback",
+      "genre": "",
+      "status": "TBR",
+      "pagesRead": "",
+      "pagesTotal": "",
+      "dimensions": "",
+      "quantity": "",
+      "price": "",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1566880981l/52379413.jpg",
+      "id": "my4qfyrztrkft",
+      "addedAt": 1798308489167
+    },
+    {
       "title": "The Shadow of the Wind",
       "owner": "Zai",
       "author": "Carlos Ruiz Zafón",
@@ -13930,5 +13949,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1798308335920
+  "savedAt": 1798308489868
 }
