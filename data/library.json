@@ -6051,6 +6051,25 @@
   ],
   "books": [
     {
+      "title": "The Director",
+      "owner": "Zai",
+      "author": "Daniel Kehlmann",
+      "format": "Paperback",
+      "genre": "",
+      "status": "TBR",
+      "pagesRead": "",
+      "pagesTotal": "",
+      "dimensions": "",
+      "quantity": "",
+      "price": "",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1751553155i/237868198.jpg",
+      "id": "my4q6jr51gue0",
+      "addedAt": 1798308049793
+    },
+    {
       "title": "The Secret History",
       "owner": "Zai",
       "author": "Donna Tartt",
@@ -13834,5 +13853,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1798308002610
+  "savedAt": 1798308050494
 }
