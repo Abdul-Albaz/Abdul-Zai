@@ -11,15 +11,15 @@
         "platform": "All",
         "status": "All"
       },
-      "music": {
+      "books": {
         "sortBy": "added",
         "sortChosen": true,
         "owner": "all",
         "platform": "All",
         "status": "All"
       },
-      "books": {
-        "sortBy": "title",
+      "music": {
+        "sortBy": "added",
         "sortChosen": true,
         "owner": "all",
         "platform": "All",
@@ -54,7 +54,7 @@
         "status": "All"
       }
     },
-    "updatedAt": 1797481592713
+    "updatedAt": 1798354332472
   },
   "zai": {
     "sortBy": "title",
