@@ -13912,7 +13912,7 @@
     "titleFont": "barlow",
     "titleSize": 52,
     "picSize": 101,
-    "titleGap": 33,
+    "titleGap": 39,
     "detailsColor": "#ffffff",
     "guestImage": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/site-guest-1792392645592.gif",
     "spaceBelow": 3,
@@ -13949,5 +13949,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1798354338923
+  "savedAt": 1798354363299
 }
