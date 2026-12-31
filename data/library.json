@@ -1,6 +1,25 @@
 {
   "games": [
     {
+      "title": "No more heroes travis strikes again",
+      "owner": "Abdul",
+      "platform": "nintendo switch",
+      "region": "",
+      "publisher": "",
+      "genre": "",
+      "sealed": "Not sealed",
+      "rarity": "",
+      "status": "Backlog",
+      "quantity": "",
+      "price": "20",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/1798694711073-cover.jpg",
+      "id": "myb4ep9op29cm",
+      "addedAt": 1798694741868
+    },
+    {
       "title": "Pray",
       "owner": "Abdul",
       "platform": "playstation 4",
@@ -13989,5 +14008,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1798694615987
+  "savedAt": 1798694742572
 }
