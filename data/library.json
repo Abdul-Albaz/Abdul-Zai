@@ -1,6 +1,25 @@
 {
   "games": [
     {
+      "title": "Star Fox",
+      "owner": "Abdul",
+      "platform": "Nintendo Switch 2",
+      "region": "Europe",
+      "publisher": "",
+      "genre": "",
+      "sealed": "Not sealed",
+      "rarity": "",
+      "status": "Backlog",
+      "quantity": "",
+      "price": "50",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/1798694849750-cover.jpg",
+      "id": "myb4hrpm989ea",
+      "addedAt": 1798694885002
+    },
+    {
       "title": "No more heroes travis strikes again",
       "owner": "Abdul",
       "platform": "nintendo switch",
@@ -14008,5 +14027,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1798694742572
+  "savedAt": 1798694885705
 }
