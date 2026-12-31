@@ -13032,6 +13032,25 @@
   ],
   "consoles": [
     {
+      "title": "Wii U",
+      "owner": "Abdul",
+      "manufacturer": "Nintendo",
+      "model": "",
+      "edition": "",
+      "region": "NTSC-U (US)",
+      "condition": "Good",
+      "boxed": "No box",
+      "serial": "",
+      "quantity": "",
+      "price": "150",
+      "purchaseDate": "",
+      "notes": "",
+      "rating": 0,
+      "cover": "https://media.gamestop.com/i/gamestop/10129109?$pdp$",
+      "id": "myb4y7ur24g5r",
+      "addedAt": 1798695652419
+    },
+    {
       "title": "nintendo ds lite",
       "owner": "Abdul",
       "manufacturer": "nintendo",
@@ -14046,5 +14065,5 @@
     "abdul": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/abdul/site-icon-1793615721897.png",
     "zai": "https://raw.githubusercontent.com/Abdul-Albaz/Abdul-Zai/main/imges/zai/site-icon-1793624346707.png"
   },
-  "savedAt": 1798695443789
+  "savedAt": 1798695653121
 }
